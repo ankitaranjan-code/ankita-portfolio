@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankita Ranjan | AI/ML Portfolio</title>
+    <meta name="description" content="Premium AI/ML Portfolio of Ankita Ranjan - Showcasing innovative projects in Machine Learning, NLP, and Data Science.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <nav class="navbar glass">
+        <div class="logo">AR<span>.ai</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="btn-primary">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm <span class="gradient-text">Ankita Ranjan</span></h1>
+            <h2 class="hero-subtitle">Building Intelligent AI & ML Solutions</h2>
+            <p class="hero-desc">Data Scientist specializing in Machine Learning, NLP, and scalable AI architectures. Transforming complex data into actionable intelligence.</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn-primary glow-effect">View My Work</a>
+                <a href="#contact" class="btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="skills" class="section">
+        <div class="section-header">
+            <h2>Core <span class="gradient-text">Expertise</span></h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card glass hover-up">
+                <h3>Python</h3>
+                <p>Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch</p>
+            </div>
+            <div class="skill-card glass hover-up">
+                <h3>Machine Learning</h3>
+                <p>Predictive Modeling, Classification, Clustering, Deep Learning</p>
+            </div>
+            <div class="skill-card glass hover-up">
+                <h3>NLP</h3>
+                <p>Transformers, LLMs, Text Classification, Sentiment Analysis</p>
+            </div>
+            <div class="skill-card glass hover-up">
+                <h3>Data Science</h3>
+                <p>EDA, Statistical Analysis, Data Visualization, ETL</p>
+            </div>
+        </div>
+        <div class="tools-list">
+            <span>Streamlit</span>
+            <span>GitHub</span>
+            <span>Antigravity</span>
+            <span>SQL</span>
+            <span>Docker</span>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="section-header">
+            <h2>Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+        <div class="projects-container">
+            <!-- Project 1 -->
+            <div class="project-card glass">
+                <div class="project-img">
+                    <img src="assets/ipl_predictor.jpg" alt="IPL Win Predictor Dashboard">
+                </div>
+                <div class="project-info">
+                    <h3>IPL Win Predictor</h3>
+                    <div class="tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Streamlit</span>
+                    </div>
+                    <div class="project-details">
+                        <p><strong>Problem:</strong> Predicting the outcome of dynamic T20 cricket matches in real-time based on current match situations.</p>
+                        <p><strong>Approach:</strong> Built a classification model trained on historical IPL ball-by-ball data, factoring in venue, current run rate, and target.</p>
+                        <p><strong>Tech Stack:</strong> Scikit-learn (Logistic Regression/Random Forest), Pandas, Streamlit.</p>
+                    </div>
+                    <a href="#" class="btn-primary btn-small">Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass reverse">
+                <div class="project-img">
+                    <img src="assets/customer_churn.jpg" alt="Customer Churn Prediction">
+                </div>
+                <div class="project-info">
+                    <h3>Customer Churn Prediction</h3>
+                    <div class="tags">
+                        <span class="tag">Data Science</span>
+                        <span class="tag">XGBoost</span>
+                        <span class="tag">PowerBI</span>
+                    </div>
+                    <div class="project-details">
+                        <p><strong>Problem:</strong> High customer attrition rate impacting telecom revenue.</p>
+                        <p><strong>Approach:</strong> Developed an end-to-end ML pipeline to identify high-risk customers, performing extensive EDA and feature engineering to boost model recall.</p>
+                        <p><strong>Tech Stack:</strong> Python, XGBoost, SMOTE (handling imbalance), Flask API, Interactive Dashboard.</p>
+                    </div>
+                    <a href="#" class="btn-primary btn-small">Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass">
+                <div class="project-img">
+                    <img src="assets/scholarflow.jpg" alt="ScholarFlowAI Dashboard">
+                </div>
+                <div class="project-info">
+                    <h3>ScholarFlowAI</h3>
+                    <div class="tags">
+                        <span class="tag">NLP</span>
+                        <span class="tag">LLMs</span>
+                        <span class="tag">AI Education</span>
+                    </div>
+                    <div class="project-details">
+                        <p><strong>Problem:</strong> Lack of personalized feedback for student essay writing and assignment submissions.</p>
+                        <p><strong>Approach:</strong> Integrated transformer-based models (LLMs) to automatically assess student work, providing structural feedback and grading suggestions.</p>
+                        <p><strong>Tech Stack:</strong> HuggingFace, FastAPI, React frontend, PostgreSQL.</p>
+                    </div>
+                    <a href="#" class="btn-primary btn-small">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section glass contact-section">
+        <h2>Let's <span class="gradient-text">Connect</span></h2>
+        <p>I'm always open to discussing data science opportunities, AI innovations, and exciting projects.</p>
+        <div class="contact-links">
+            <a href="mailto:hello@ankitaranjan.ai" class="btn-secondary">hello@ankitaranjan.ai</a>
+            <a href="#" class="btn-secondary">LinkedIn</a>
+            <a href="#" class="btn-secondary">GitHub</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ankita Ranjan. Designed with AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
